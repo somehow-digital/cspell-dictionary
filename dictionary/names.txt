@@ -18,6 +18,7 @@ nuxthub
 nuxtjs
 nvmrc
 pandacss
+pestphp
 phpstan
 pinia
 qwik
