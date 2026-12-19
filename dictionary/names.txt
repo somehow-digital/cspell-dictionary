@@ -24,6 +24,7 @@ pinia
 qwik
 qwikdev
 reka
+shivammathur
 sonarcloud
 stackoverflow
 supabase
